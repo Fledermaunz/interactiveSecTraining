@@ -13,3 +13,7 @@ A07 - Authentication Failures
     - logic flaws in the login/registration flow
     - insecure session or cookie handling
 - Exercise: register as aDmiN to bind the admin session to ourselves
+
+A09 - Logging & Alerting Failures
+- Good logging underpins accountability (being able to prove who did what, when, and from where)
+- Exercise: investigate interaction with website, check who brute forced into the admin acc and what they wanted to get
