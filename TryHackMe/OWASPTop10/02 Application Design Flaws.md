@@ -25,3 +25,25 @@ AS02 - Security Misconfigurations
     Integrate configuration reviews and automated security checks into your deployment pipeline
   
 - Exercise: perform an invalid request on the API
+
+AS03: Software Supply Chain Failures
+- Common Patterns
+
+    Using unverified or unmaintained libraries and dependencies
+    Automatically installing updates without verification
+    Over-reliance on third-party AI models without monitoring or auditing
+    Insecure build or / processes that allow tampering
+    Poor license or provenance tracking for components
+    Lack of monitoring for vulnerabilities in dependencies after deployment
+
+- How To Protect The Supply Chain
+
+    Verify all third-party components, libraries, and AI models before use
+    Monitor and patch dependencies regularly
+    Sign, verify, and audit software updates and packages
+    Lock down pipelines and build processes to prevent tampering
+    Track provenance and licensing for all dependencies
+    Implement runtime monitoring for unusual behavior from dependencies or AI components
+    Integrate supply chain threat modelling into the , including testing, deployment, and update workflows
+  
+- Exercise: look through the data what curl POST payload returns the Flag
