@@ -47,3 +47,21 @@ AS03: Software Supply Chain Failures
     Integrate supply chain threat modelling into the , including testing, deployment, and update workflows
   
 - Exercise: look through the data what curl POST payload returns the Flag
+
+Task 4: AS04: Cryptographic Failures
+
+Cryptographic Failures occur when encryption is used incorrectly or not at all, which includes like weak algorithms, hard-coded keys, poor key handling, or unencrypted sensitive data.
+
+- Exercise: check ip-address as code view in browser, click on JavaScript file. Find ECB encryption Method with key and decrypt file
+
+Task 5: AS06: Insecure Design
+
+As of 2025, there are several common insecure designs:
+
+    Weak business logic controls, like recovery or approval flows
+    Flawed assumptions about user or model behaviour
+    AI componenets with unchecked authority, or access
+    Test or debug bypasses left in production
+    No consistent abuse-case review or AI threat modelling
+
+- Exercise: Check ip api-address per gobuster. Find users. Navigate to  http://>>ip-address<</api/messages/admin
